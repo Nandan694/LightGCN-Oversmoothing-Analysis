@@ -38,7 +38,7 @@ A PyTorch Geometric implementation of **LightGCN** (He et al., SIGIR 2020) evalu
 | `BATCH` | `1024` | Training mini-batch size |
 | `REG` | `1e-4` | Layer-0 $L_2$ regularization coefficient ($\lambda$) |
 | `EPOCHS` | `100` | Full passes over the training interactions |
-| `K` | `20` | Evaluation cutoff for Recall@$K$ and NDCG@$K$ |
+| `K` | `20` | Evaluation cutoff for Recall@20 and NDCG@20 |
 
 ---
 
