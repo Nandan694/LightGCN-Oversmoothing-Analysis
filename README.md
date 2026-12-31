@@ -89,5 +89,5 @@ Download the [MovieLens-100K](https://grouplens.org/datasets/movielens/100k/) da
 
 ```bash
 pip install torch torch-geometric pandas numpy matplotlib
-python SPIKE.py
+python SPIKE.py --layers 1  # repeat with --layers 3 and --layers 6
 ```
